@@ -4,6 +4,7 @@ date: 2025-04-17 22:01:16
 tags: 
   - mihomo
   - archlinux
+  - clash
 categories: 
   - Tinkering
 ---

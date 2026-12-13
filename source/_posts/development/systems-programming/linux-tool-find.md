@@ -6,7 +6,6 @@ tags:
   - find
 categories:
   - Development
-  - Generic
 ---
 
 `find` 是 Linux 和 macOS 中非常强大的文件搜索命令。它可以根据文件名、类型、大小、修改时间、权限等条件实时遍历目录树，并对找到的文件直接执行操作。

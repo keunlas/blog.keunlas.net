@@ -6,7 +6,6 @@ tags:
   - sdl3
 categories:
   - Development
-  - SDL3
 ---
 
 # 渲染第一个 SDL 窗口

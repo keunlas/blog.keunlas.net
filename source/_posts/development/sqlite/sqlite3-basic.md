@@ -6,7 +6,6 @@ tags:
   - sqlite3
 categories:
   - Development
-  - SQLite3
 ---
 
 # 介绍

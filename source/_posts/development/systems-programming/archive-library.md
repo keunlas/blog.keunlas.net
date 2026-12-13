@@ -10,7 +10,6 @@ tags:
   - ar
 categories:
   - Development
-  - Systems Programming
 ---
 
 库文件是将多个 `.o` 目标文件打包后的产物，供程序在编译链接时使用。根据链接方式的不同，分为静态库（`.a`）和动态库（`.so`）：

@@ -5,7 +5,6 @@ tags:
   - regex
 categories:
   - Development
-  - Regex
 ---
 
 > 基于 ECMAScript 正则表达式语法

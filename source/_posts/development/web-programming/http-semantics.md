@@ -5,7 +5,6 @@ tags:
   - http
 categories:
   - Development
-  - Web Programming
 ---
 
 ## 方法与语义

@@ -9,7 +9,6 @@ tags:
   - gcc
 categories:
   - Development
-  - Systems Programming
 ---
 
 

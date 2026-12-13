@@ -2,13 +2,12 @@
 title: 自建 CA 证书并用其签名服务器证书
 date: 2026-08-15 21:34:18
 tags:
-  - CA
-  - TLS
-  - SSL
-  - OpenSSL
+  - ca
+  - tls
+  - ssl
+  - openssl
 categories:
-  - Development
-  - Generic
+  - Tinkering
 ---
 
 # 自建 CA
